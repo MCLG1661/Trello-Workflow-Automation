@@ -2,13 +2,13 @@
 
 *Automação de workflows e gerenciamento de tarefas com Python e Trello API*
 
-![Python](https://img.shields.io/badge/Python-3.7+-3776AB?logo=python&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-API-0052CC?logo=trello&logoColor=white)  
-![Workflow Automation](https://img.shields.io/badge/Workflow-Automation-2E8B57)
-![API](https://img.shields.io/badge/Integration-REST%20API-orange)
-![dotenv](https://img.shields.io/badge/Security-.env-yellow)
-![DIO](https://img.shields.io/badge/DIO-Project-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![Python](docs/badges/badge-9b38934b01e5986c9cc6.svg)
+![Trello](docs/badges/badge-dafdcf93d6fd84cc9791.svg)  
+![Workflow Automation](docs/badges/badge-8b4c3ccebc57dab5cc3a.svg)
+![API](docs/badges/badge-6a7f5ba2598fa72cbc29.svg)
+![dotenv](docs/badges/badge-60026ed8975b5af06113.svg)
+![DIO](docs/badges/badge-60f68485c4596b7a7169.svg)
+![Status](docs/badges/badge-f425255b8a6a09cd9372.svg)
 
 O **Trello Automation Agent** é uma aplicação Python desenvolvida para automatizar
 operações e fluxos de trabalho no Trello.
