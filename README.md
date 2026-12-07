@@ -8,7 +8,7 @@
 ![API](https://img.shields.io/badge/Integration-REST%20API-orange)
 ![dotenv](https://img.shields.io/badge/Security-.env-yellow)
 ![DIO](https://img.shields.io/badge/DIO-Project-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
 O **Trello Automation Agent** é uma aplicação Python desenvolvida para automatizar
 operações e fluxos de trabalho no Trello.
